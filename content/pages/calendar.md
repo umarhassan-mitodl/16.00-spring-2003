@@ -45,7 +45,7 @@ Aerodynamics
 {{< tdclose >}}{{< tdopen >}}
 Chapter 3, Aerodynamics    
 EOI: Airships, EOI: Heavier Than Air    
-{{% resource_link "ce035c7c-e2ce-4018-919d-ea158aecc674" "FoilSim" %}}
+[FoilSim](http://www.grc.nasa.gov/WWW/K-12/FoilSim/index.html)
 {{< tdclose >}}{{< tdopen >}}
  
 {{< tdclose >}}{{< trclose >}}{{< tropen >}}{{< tdopen >}}
@@ -140,7 +140,7 @@ Preliminary Design Review: Due
 {{< tdclose >}}{{< tdopen >}}
 Ethics in Engineering
 {{< tdclose >}}{{< tdopen >}}
-{{% resource_link "15b7d636-7830-4dca-9176-44e2a74a6d91" "Challenger Case Study" %}}
+[Challenger Case Study](http://web.archive.org/web/20160306184335/http://www.onlineethics.org/cms/glossary/12893.aspx)
 {{< tdclose >}}{{< tdopen >}}
  
 {{< tdclose >}}{{< trclose >}}{{< tropen >}}{{< tdopen >}}
@@ -165,7 +165,7 @@ PDP Examples on CD-ROM
 {{< tdclose >}}{{< tdopen >}}
 Orbital Mechanics
 {{< tdclose >}}{{< tdopen >}}
-{{% resource_link "3bbf14b6-d91d-467a-8e87-1d8e0fb8304c" "Machine Tools" %}}
+[Machine Tools](http://web.archive.org/web/20050923074310/http://web.mit.edu/2.670/www/Tutorials/Machining/Description.html)
 {{< tdclose >}}{{< tdopen >}}
  
 {{< tdclose >}}{{< trclose >}}{{< tropen >}}{{< tdopen >}}
@@ -198,7 +198,7 @@ Completed Design Review: Due
 Extravehicular Activity (EVA)
 {{< tdclose >}}{{< tdopen >}}
 Chapter 11, Human Space Exploration    
-{{% resource_link "1eda25bc-ce65-4dec-8805-62e67c06fa60" "Space Team Online" %}}
+[Space Team Online](http://web.archive.org/web/20160223191939/http://quest.arc.nasa.gov/space/teachers/suited/0content.html)
 {{< tdclose >}}{{< tdopen >}}
 Personal Design Portfolio: Due
 {{< tdclose >}}{{< trclose >}}{{< tropen >}}{{< tdopen >}}
